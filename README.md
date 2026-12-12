@@ -26,7 +26,9 @@ Kullanıcının seçtiği kaynak dilden hedef dile metin çeviren bir Windows Fo
 - Çeviri geçmişi listesi ve geçmişi `.txt` dosyasına kaydetme
 
 ## Ekran Görüntüleri
-(Buraya en az 2 ekran görüntüsü eklenecek: normal çeviri ve çevrimdışı hata mesajı.)
+<img width="691" height="581" alt="ekodev8-2" src="https://github.com/user-attachments/assets/57e52d1b-9313-4ffb-b28d-5a730a803d9c" />
+<img width="692" height="582" alt="ekodev8" src="https://github.com/user-attachments/assets/ae721bd5-c809-4a9a-a787-ece42865adf3" />
+
 
 ## Bilinen Sınırlamalar
 - MyMemory ücretsiz sürümünde tek istekte en fazla 500 karakter ve günlük kullanım sınırı vardır.
